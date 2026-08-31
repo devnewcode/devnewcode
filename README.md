@@ -45,6 +45,8 @@ Live: [https://intelli-quiz-flax.vercel.app/](https://intelli-quiz-flax.vercel.a
 * Role-based platform for students, admins, and superadmins with JWT authentication
 * Timed assessments with question randomization, auto-submit, and tab-switch detection
 * AI-powered quiz generation and answer explanations via Google Gemini API
+* Real-time multiplayer quizzes with Socket.IO, synchronized gameplay, live scores, and competitive rankings
+* Guest play support allowing users to take quizzes without creating an account
 * Analytics dashboard with performance insights and CSV export for admins
 * Scalable REST APIs with optimized MongoDB schemas using Mongoose
 
