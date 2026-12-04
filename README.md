@@ -1,5 +1,5 @@
 <h1 align="center">Devrath Teotia</h1>
-<h3 align="center">Full Stack Developer • MERN Stack • Next.js • GenAI(RAG, LangGraph)</h3>
+<h3 align="center">Full Stack Developer • MERN Stack • Next.js • GenAI</h3>
 
 <p align="center">
   Building scalable web applications with clean architecture & performance in mind.
@@ -65,7 +65,7 @@ Live: [https://intelli-quiz-flax.vercel.app/](https://intelli-quiz-flax.vercel.a
 
 ### 🔹 YourPoints (AI Knowledge Organizer)
 
-Code: [GITHUB](https://github.com/devnewcode/YourPoints)
+Code: [https://github.com/devnewcode/YourPoints](https://github.com/devnewcode/YourPoints)
 
 A personal knowledge library where saved links, notes, and PDFs are automatically summarized, tagged, and categorized by AI.
 
